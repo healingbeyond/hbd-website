@@ -20,8 +20,7 @@ export function PodcastPage() {
           <div className="max-w-3xl mx-auto text-center space-y-6">
             <p className="text-teal text-sm font-semibold tracking-widest uppercase">Listen Now</p>
             <h1 className="text-4xl md:text-5xl font-bold text-navy leading-tight">
-              Healing Beyond Diagnosis
-              <span className="block text-teal mt-2">Podcast</span>
+              The Recovery Paradox
             </h1>
             <div className="w-16 h-1 bg-orange mx-auto rounded-full" />
             <p className="text-navy/60 text-lg leading-relaxed max-w-2xl mx-auto">
@@ -44,7 +43,7 @@ export function PodcastPage() {
                 frameBorder="0"
                 allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                 loading="lazy"
-                title="Healing Beyond Diagnosis Podcast on Spotify"
+                title="The Recovery Paradox on Spotify"
                 style={{ borderRadius: "12px" }}
               />
             </div>
