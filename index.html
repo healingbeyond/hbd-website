@@ -16,6 +16,22 @@
     <meta name="twitter:description" content="Resources, tools and conversations about the emotional side of recovery after life-changing diagnoses." />
     <meta name="twitter:image" content="/logo.png" />
     <title>Healing Beyond Diagnosis Initiative</title>
+    <!-- Public-page-only, cookie-free visitor analytics. Exclude tools and private routes. -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.va('beforeSend', function (event) {
+        if (event.type !== 'pageview') return null;
+        try {
+          var url = new URL(event.url, window.location.origin);
+          var publicPaths = ['/', '/about', '/bdrs', '/steph-sara', '/podcast', '/resources', '/contact'];
+          if (url.origin !== window.location.origin || !publicPaths.includes(url.pathname)) return null;
+          url.search = '';
+          url.hash = '';
+          return Object.assign({}, event, { url: url.href });
+        } catch (_) { return null; }
+      });
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
     <div id="root"></div>
