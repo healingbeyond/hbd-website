@@ -25,6 +25,14 @@ const credentialGroups = [
     ],
   },
   {
+    heading: "Professional Memberships and Affiliations",
+    items: [
+      "Association of Social Workers in Northern Canada (ASWNC) — Regular Member, Corey Furnival",
+      "Canadian Association of Social Workers (CASW) — affiliation through ASWNC membership",
+      "Ontario Brain Injury Association (OBIA) — participation in the Brain Injury Speaks Network",
+    ],
+  },
+  {
     heading: "Professional certifications",
     items: [
       "Certified Clinical Trauma Professional (CCTP), Levels I and II",
@@ -195,7 +203,7 @@ export function AboutPage() {
               </div>
             ))}
           </div>
-          <p className="mt-7 text-sm leading-relaxed text-navy/60">Professional training and continuing education are not equivalent to regulatory licensure. HBDI resources do not replace regulated medical, psychological, or rehabilitation care.</p>
+          <p className="mt-7 text-sm leading-relaxed text-navy/60">Professional memberships and network participation listed here belong to Corey Furnival personally, not HBDI, and do not imply organizational endorsement or additional licensure. Professional training and continuing education are not equivalent to regulatory licensure. HBDI resources do not replace regulated medical, psychological, or rehabilitation care.</p>
         </div>
       </section>
 
