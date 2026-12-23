@@ -1,3 +1,4 @@
+import { guides } from "@/seo/guides";
 import { BookOpen, Coffee, Compass, Headphones, HeartHandshake, Map as MapIcon, Search, X } from "lucide-react";
 import { type ComponentType, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
@@ -107,6 +108,7 @@ function getCategories(title: string): Pathway[] {
   return ["learning", "individual"];
 }
 const catalog = [
+  ...guides.map(guide => ({ title: guide[1], description: guide[2], status: "Free reading guide", action: "Read guide", to: "/" + guide[0], categories: ["individual", "caregiver", "learning", "services"] as Pathway[] })),
   ...sections.flatMap(section => section.items.map(item => ({ ...item, categories: getCategories(item.title) }))),
   ...additionalResources,
 ];
@@ -124,7 +126,7 @@ export function ResourcesPage() {
     if (search.trim() && !text.includes(search.trim().toLowerCase())) return false;
     if (kind === "free" && !(/free|available now/i.test(item.status))) return false;
     if (kind === "assessments" && !(/assessment|recovery companion|BDRS/i.test(item.title))) return false;
-    if (kind === "reading" && !(/pdf|amazon|podcast|journal/i.test(item.status + " " + item.title))) return false;
+    if (kind === "reading" && !(/pdf|amazon|podcast|journal|reading guide/i.test(item.status + " " + item.title))) return false;
     return true;
   });
   const navigate = (value: Pathway | null) => {
@@ -141,6 +143,7 @@ export function ResourcesPage() {
           <p className="text-sm font-semibold uppercase tracking-widest text-navy/70">HBDI Resource Library</p>
           <h1 className="mt-3 text-4xl font-bold text-navy md:text-5xl">Find the support you need</h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-navy/70">Explore free guides, tools, assessments, and trusted resources for life beyond diagnosis.</p>
+          <Link to="/guides" className="mt-5 inline-block font-semibold text-teal-dark underline">Read our free emotional recovery guides</Link>
         </div>
       </section>
 

@@ -10,10 +10,12 @@ import { StephSaraPage } from "@/pages/StephSaraPage";
 import { PodcastPage } from "@/pages/PodcastPage";
 import { ResourcesPage } from "@/pages/ResourcesPage";
 import { ContactPage } from "@/pages/ContactPage";
+import { GuidesPage } from "@/pages/GuidesPage";
+import { guidePaths } from "./guides";
 import { type PublicPath } from "./pages";
 export { organization, pages, siteUrl } from "./pages";
 
-const components = {
+const components: Record<string, ComponentType> = {
   "/": HomePage,
   "/about": AboutPage,
   "/bdrs": BdrsPage,
@@ -21,7 +23,8 @@ const components = {
   "/resources": ResourcesPage,
   "/podcast": PodcastPage,
   "/contact": ContactPage,
-} satisfies Record<PublicPath, ComponentType>;
+  ...Object.fromEntries(guidePaths.map(path => [path, GuidesPage])),
+};
 
 export function renderPublicPage(path: PublicPath) {
   const Page = components[path];

@@ -30,6 +30,42 @@
       "destination": "/contact.html"
     },
     {
+      "source": "/guides",
+      "destination": "/guides.html"
+    },
+    {
+      "source": "/brain-injury-recovery-renfrew-county",
+      "destination": "/brain-injury-recovery-renfrew-county.html"
+    },
+    {
+      "source": "/invisible-grief-after-diagnosis",
+      "destination": "/invisible-grief-after-diagnosis.html"
+    },
+    {
+      "source": "/identity-after-brain-injury",
+      "destination": "/identity-after-brain-injury.html"
+    },
+    {
+      "source": "/emotional-support-after-stroke",
+      "destination": "/emotional-support-after-stroke.html"
+    },
+    {
+      "source": "/caregiver-support-renfrew-county",
+      "destination": "/caregiver-support-renfrew-county.html"
+    },
+    {
+      "source": "/life-after-hospital-discharge",
+      "destination": "/life-after-hospital-discharge.html"
+    },
+    {
+      "source": "/finding-purpose-with-chronic-illness",
+      "destination": "/finding-purpose-with-chronic-illness.html"
+    },
+    {
+      "source": "/emotional-support-for-seniors-ontario",
+      "destination": "/emotional-support-for-seniors-ontario.html"
+    },
+    {
       "source": "/((?!assets/__viktor_meta\\.json).*)",
       "destination": "/app.html"
     }

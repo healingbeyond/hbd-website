@@ -49,4 +49,4 @@ for (const [path, page] of Object.entries(pages)) {
 await writeFile("dist/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.join("\n") + "\n</urlset>\n");
 await writeFile("dist/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + siteUrl + "/sitemap.xml\n");
 await rm(".seo-build", { recursive: true, force: true });
-console.log("Verified 7 prerendered public pages, noindex SPA fallback, sitemap and robots.txt.");
+console.log(`Verified ${urls.length} prerendered public pages, noindex SPA fallback, sitemap and robots.txt.`);
