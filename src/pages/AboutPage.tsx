@@ -156,6 +156,8 @@ export function AboutPage() {
             <div>
               <SectionHeading eyebrow="5 · Beyond Diagnosis Theory" title="A framework for the parts of recovery that can be hard to see" />
               <p className="mt-5 leading-relaxed text-navy/65">Developed from lived experience, the theory recognizes the person and caregiver within a wider recovery ecosystem.</p>
+              <Link to="/beyond-diagnosis-theory" className="mt-4 inline-flex items-center gap-2 font-semibold text-teal-dark underline">Explore Beyond Diagnosis Theory™ <ArrowRight className="size-4" /></Link>
+              <Link to="/knowledge-centre" className="mt-3 block font-semibold text-teal-dark underline">Visit the knowledge centre</Link>
             </div>
             <div className="grid grid-cols-2 gap-x-8 gap-y-7 sm:grid-cols-3">
               {dimensions.map((dimension, index) => (

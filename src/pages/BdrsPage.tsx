@@ -70,10 +70,14 @@ export function BdrsPage() {
             <article className="rounded-2xl border border-navy/10 bg-white p-7">
               <h2 className="text-2xl font-bold text-navy">The BDRA pathway</h2>
               <p className="mt-3 leading-relaxed text-navy/70">The five-part BDRA flow is Intake → Stage 1 Beyond Diagnosis Recovery Assessment → Stage 2 Integration → Stage 3 Transformation → Follow-Up.</p>
+              <a href="/beyond-diagnosis-recovery-assessment" className="mt-4 inline-block font-semibold text-teal-dark underline">Learn about the BDRA pathway</a>
             </article>
             <article className="rounded-2xl border border-navy/10 bg-white p-7">
               <h2 className="text-2xl font-bold text-navy">Separate BDRS tools</h2>
               <p className="mt-3 leading-relaxed text-navy/70">The Five Pillars and Caregiver Assessment are separate from the five-part BDRA flow. Each keeps its own purpose, questions and interpretation.</p>
+              <a href="/five-pillars-caregiver-assessment" className="mt-4 block font-semibold text-teal-dark underline">Five Pillars and Caregiver Assessment</a>
+              <a href="/im-fine-assessment" className="mt-2 block font-semibold text-teal-dark underline">I’m Fine Assessment — pilot overview</a>
+              <a href="/knowledge-centre" className="mt-2 block font-semibold text-teal-dark underline">Explore the knowledge centre</a>
             </article>
             <article className="rounded-2xl border border-navy/10 bg-white p-7">
               <h2 className="text-2xl font-bold text-navy">What happens after an assessment?</h2>

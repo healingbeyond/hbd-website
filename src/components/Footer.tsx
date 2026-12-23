@@ -26,6 +26,7 @@ export function Footer() {
               <Link to="/bdrs" className="text-cream/60 hover:text-teal transition-colors text-sm">BDRS</Link>
               <Link to="/steph-sara" className="text-cream/60 hover:text-teal transition-colors text-sm">STEPH / SARA</Link>
               <Link to="/resources" className="text-cream/60 hover:text-teal transition-colors text-sm">Resources & Tools</Link>
+              <Link to="/knowledge-centre" className="text-cream/60 hover:text-teal transition-colors text-sm">Knowledge Centre</Link>
               <Link to="/guides" className="text-cream/60 hover:text-teal transition-colors text-sm">Recovery Guides</Link>
               <Link to="/contact" className="text-cream/60 hover:text-teal transition-colors text-sm">Contact</Link>
             </div>

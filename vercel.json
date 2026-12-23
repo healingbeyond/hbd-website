@@ -66,6 +66,26 @@
       "destination": "/emotional-support-for-seniors-ontario.html"
     },
     {
+      "source": "/knowledge-centre",
+      "destination": "/knowledge-centre.html"
+    },
+    {
+      "source": "/beyond-diagnosis-theory",
+      "destination": "/beyond-diagnosis-theory.html"
+    },
+    {
+      "source": "/beyond-diagnosis-recovery-assessment",
+      "destination": "/beyond-diagnosis-recovery-assessment.html"
+    },
+    {
+      "source": "/five-pillars-caregiver-assessment",
+      "destination": "/five-pillars-caregiver-assessment.html"
+    },
+    {
+      "source": "/im-fine-assessment",
+      "destination": "/im-fine-assessment.html"
+    },
+    {
       "source": "/((?!assets/__viktor_meta\\.json).*)",
       "destination": "/app.html"
     }

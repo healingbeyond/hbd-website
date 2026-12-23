@@ -4,6 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 const navLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
+  { to: "/knowledge-centre", label: "Knowledge" },
   { to: "/bdrs", label: "BDRS" },
   { to: "/steph-sara", label: "STEPH / SARA" },
   { to: "/resources", label: "Resources & Tools" },
@@ -29,12 +30,12 @@ export function Navbar() {
             </div>
           </Link>
 
-          <div className="hidden lg:flex items-center gap-1">
+          <div className="hidden xl:flex items-center gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.to}
                 to={link.to}
-                className={`px-3 xl:px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
+                className={`px-2 xl:px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                   location.pathname === link.to || (link.to === "/resources" && (location.pathname.startsWith("/resources/") || location.pathname.startsWith("/assessments")))
                     ? "text-teal-dark bg-teal/10"
                     : "text-navy/75 hover:text-teal-dark hover:bg-warm-gray"
@@ -54,7 +55,7 @@ export function Navbar() {
             </a>
           </div>
 
-          <div className="lg:hidden flex items-center gap-2 ml-auto">
+          <div className="xl:hidden flex items-center gap-2 ml-auto">
             <a
               href={COLIB_BOOKING_URL}
               target="_blank"
@@ -80,7 +81,7 @@ export function Navbar() {
         </div>
 
         {isOpen && (
-          <div id="mobile-navigation" className="lg:hidden pb-4 border-t border-navy/10 mt-1">
+          <div id="mobile-navigation" className="xl:hidden pb-4 border-t border-navy/10 mt-1">
             <div className="flex flex-col gap-1 pt-3">
               {navLinks.map((link) => (
                 <Link
