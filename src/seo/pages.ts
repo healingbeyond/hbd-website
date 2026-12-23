@@ -1,3 +1,4 @@
+import { guides } from "./guides";
 export const siteUrl = "https://healingbeyonddiagnosis.ca";
 export const pages = {
   "/": {
@@ -27,8 +28,10 @@ export const pages = {
   "/contact": {
     "title": "Emotional Recovery Support in Renfrew County | HBDI",
     "description": "Contact Healing Beyond Diagnosis Initiative in the Ottawa Valley, Ontario, to learn about non-clinical recovery resources and caregiver support."
-  }
-} as const;
+  },
+  "/guides": { title: "Emotional Recovery and Caregiver Guides | HBDI", description: "Free guides on identity, invisible grief, brain injury, stroke, chronic illness, hospital discharge, caregiving and aging in Ontario." },
+  ...Object.fromEntries(guides.map(guide => ["/" + guide[0], { title: guide[1] + " | HBDI", description: guide[2] }]))
+} as Record<string, {title: string; description: string}>;
 export type PublicPath = keyof typeof pages;
 
 export function getPage(pathname: string) {

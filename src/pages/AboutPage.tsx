@@ -130,6 +130,15 @@ export function AboutPage() {
             </div>
           </div>
         </div>
+        <div className="container mx-auto mt-10">
+          <h3 className="text-xl font-bold text-navy">Public listings and research connections</h3>
+          <ul className="mt-4 space-y-3 text-navy/75">
+            <li><a href="https://www.ovoht.ca/partners/" className="font-semibold text-teal-dark underline">Ottawa Valley Ontario Health Team — partner directory</a>: HBDI is listed among community partners.</li>
+            <li><a href="https://cihr-irsc.gc.ca/e/54695.html" className="font-semibold text-teal-dark underline">CIHR — aging in the community Partner Linkage Tool</a>: HBDI is seeking academic collaborators for independent evaluation.</li>
+            <li><a href="https://cihr-irsc.gc.ca/e/54631.html" className="font-semibold text-teal-dark underline">CIHR — Reimagining Acute Care Linkage Tool</a>: HBDI is seeking collaborators interested in the transition from hospital to home and community.</li>
+          </ul>
+          <p className="mt-4 text-sm text-navy/70">Directory listings do not establish clinical validation, CIHR funding or endorsement. HBDI's tools are non-diagnostic and intended to complement professional care.</p>
+        </div>
         <div className="container mx-auto mt-10"><p className="border-l-4 border-navy/15 pl-5 text-sm italic leading-relaxed text-navy/70">These connections are described as engagement and exploration. They do not imply endorsement, funding, affiliation or formal partnership.</p></div>
       </section>
 
