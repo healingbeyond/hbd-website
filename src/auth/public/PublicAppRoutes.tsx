@@ -13,6 +13,7 @@ import { ResourcesPage } from "@/pages/ResourcesPage";
 import { ContactPage } from "@/pages/ContactPage";
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { PageMetadata } from "@/seo/PageMetadata";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -26,6 +27,7 @@ function PublicShell() {
   return (
     <div className="min-h-screen flex flex-col">
       <ScrollToTop />
+      <PageMetadata />
       <Navbar />
       <main className="flex-1 flex flex-col pt-16 md:pt-20">
         <Outlet />

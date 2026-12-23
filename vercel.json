@@ -1,9 +1,37 @@
 {
-  "buildCommand": "tsc -b && vite build",
+  "buildCommand": "tsc -b && vite build && npm run build:seo",
   "rewrites": [
     {
-      "source": "/((?!assets/__viktor_meta\\.json).*)",
+      "source": "/",
       "destination": "/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/bdrs",
+      "destination": "/bdrs.html"
+    },
+    {
+      "source": "/steph-sara",
+      "destination": "/steph-sara.html"
+    },
+    {
+      "source": "/resources",
+      "destination": "/resources.html"
+    },
+    {
+      "source": "/podcast",
+      "destination": "/podcast.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/((?!assets/__viktor_meta\\.json).*)",
+      "destination": "/app.html"
     }
   ]
 }

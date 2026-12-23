@@ -4,15 +4,16 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-  "dev": "vite",
-  "build": "npx convex codegen --url https://deafening-otter-898.convex.site && tsc -b && vite build",
-  "postinstall": "",
-  "preview": "vite preview",
-  "check": "biome check .",
-  "format": "biome check --write .",
-  "lint": "biome lint .",
-  "typecheck": "tsc --noEmit"
-},
+    "dev": "vite",
+    "build": "npx convex codegen --url https://deafening-otter-898.convex.site && tsc -b && vite build && npm run build:seo",
+    "postinstall": "",
+    "preview": "vite preview",
+    "check": "biome check .",
+    "format": "biome check --write .",
+    "lint": "biome lint .",
+    "typecheck": "tsc --noEmit",
+    "build:seo": "vite build --ssr src/seo/render.tsx --outDir .seo-build && node scripts/prerender.mjs"
+  },
   "dependencies": {
     "@convex-dev/auth": "^0.0.90",
     "@hookform/resolvers": "^5.2.2",
