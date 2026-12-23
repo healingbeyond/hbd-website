@@ -16,7 +16,7 @@
         if (event.type !== 'pageview') return null;
         try {
           var url = new URL(event.url, window.location.origin);
-          var publicPaths = ['/', '/about', '/bdrs', '/steph-sara', '/podcast', '/resources', '/contact', '/guides', '/brain-injury-recovery-renfrew-county', '/invisible-grief-after-diagnosis', '/identity-after-brain-injury', '/emotional-support-after-stroke', '/caregiver-support-renfrew-county', '/life-after-hospital-discharge', '/finding-purpose-with-chronic-illness', '/emotional-support-for-seniors-ontario'];
+          var publicPaths = ['/', '/about', '/bdrs', '/steph-sara', '/podcast', '/resources', '/contact', '/guides', '/knowledge-centre', '/beyond-diagnosis-theory', '/beyond-diagnosis-recovery-assessment', '/five-pillars-caregiver-assessment', '/im-fine-assessment', '/brain-injury-recovery-renfrew-county', '/invisible-grief-after-diagnosis', '/identity-after-brain-injury', '/emotional-support-after-stroke', '/caregiver-support-renfrew-county', '/life-after-hospital-discharge', '/finding-purpose-with-chronic-illness', '/emotional-support-for-seniors-ontario'];
           if (url.origin !== window.location.origin || !publicPaths.includes(url.pathname)) return null;
           url.search = '';
           url.hash = '';

@@ -12,6 +12,7 @@ export function StephSaraPage() {
             <a href="https://steph.floot.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-teal px-7 py-3.5 font-semibold text-navy transition-colors hover:bg-teal-light">
               Open STEPH &amp; SARA <ExternalLink className="size-4" />
             </a>
+            <a href="/knowledge-centre" className="mt-4 block font-semibold text-teal-dark underline">Explore the HBDI knowledge centre</a>
           </div>
         </div>
       </section>

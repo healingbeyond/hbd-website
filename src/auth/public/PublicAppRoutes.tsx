@@ -15,6 +15,8 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { GuidesPage } from "@/pages/GuidesPage";
 import { guidePaths } from "@/seo/guides";
+import { KnowledgePage } from "@/pages/KnowledgePage";
+import { knowledgePaths } from "@/seo/knowledge";
 import { PageMetadata } from "@/seo/PageMetadata";
 
 function ScrollToTop() {
@@ -58,6 +60,7 @@ export function PublicAppRoutes() {
           <Route path="/resources/five-pillars" element={<Navigate to="/bdrs" replace />} />
           <Route path="/resources/caregiver" element={<Navigate to="/bdrs" replace />} />
           <Route path="/resources/:toolId" element={<ToolPage />} />
+          {knowledgePaths.map(path => <Route key={path} path={path} element={<KnowledgePage />} />)}
           {guidePaths.map(path => <Route key={path} path={path} element={<GuidesPage />} />)}
           <Route path="/contact" element={<ContactPage />} />
         </Route>

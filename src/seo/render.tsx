@@ -12,6 +12,8 @@ import { ResourcesPage } from "@/pages/ResourcesPage";
 import { ContactPage } from "@/pages/ContactPage";
 import { GuidesPage } from "@/pages/GuidesPage";
 import { guidePaths } from "./guides";
+import { KnowledgePage } from "@/pages/KnowledgePage";
+import { knowledgePaths } from "./knowledge";
 import { type PublicPath } from "./pages";
 export { organization, pages, siteUrl } from "./pages";
 
@@ -23,6 +25,7 @@ const components: Record<string, ComponentType> = {
   "/resources": ResourcesPage,
   "/podcast": PodcastPage,
   "/contact": ContactPage,
+  ...Object.fromEntries(knowledgePaths.map(path => [path, KnowledgePage])),
   ...Object.fromEntries(guidePaths.map(path => [path, GuidesPage])),
 };
 
