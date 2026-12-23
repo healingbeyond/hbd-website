@@ -3,7 +3,7 @@ import { ArrowRight, BookOpen, CheckCircle2, Headphones, Lightbulb, Map, Network
 
 const initiatives = [
   { icon: Map, title: "HBDI Resource Navigator", text: "A practical way to find services, programs and community support." },
-  { icon: Headphones, title: "Podcast", text: "The Healing Beyond Diagnosis Podcast brings lived experience and recovery conversations into the open." },
+  { icon: Headphones, title: "Podcast", text: "The Recovery Paradox brings lived experience and recovery conversations into the open." },
   { icon: BookOpen, title: "Books and written resources", text: "Published books and educational writing explore identity, grief, purpose and life after diagnosis." },
   { icon: NotebookPen, title: "Reflection materials", text: "Journals, worksheets and caregiver materials turn the initiative’s ideas into practical reflection." },
 ];

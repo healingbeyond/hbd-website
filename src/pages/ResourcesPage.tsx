@@ -58,7 +58,7 @@ const sections: ResourceSection[] = [
     title: "Podcast & Learning",
     description: "Conversations and educational content about life beyond diagnosis.",
     icon: Headphones,
-    items: [{ title: "Healing Beyond Diagnosis Podcast", description: "Conversations about brain injury, invisible grief, identity, caregiving and recovery.", status: "Available now", action: "Listen", to: "/podcast" }],
+    items: [{ title: "The Recovery Paradox", description: "Conversations about brain injury, invisible grief, identity, caregiving and recovery.", status: "Available now", action: "Listen", to: "/podcast" }],
   },
 ];
 

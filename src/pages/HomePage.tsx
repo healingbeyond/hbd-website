@@ -28,6 +28,7 @@ function HeroSection() {
           <p className="text-navy/65 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
             Supporting emotional recovery after brain injury, chronic illness, disability, trauma, and life-changing diagnoses. Because when clinical treatment ends, emotional recovery often begins.
           </p>
+          <p className="text-navy/65 text-base max-w-2xl mx-auto leading-relaxed">Based in Renfrew County, serving Ontario with non-clinical recovery resources and caregiver support.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
             <Link to="/resources" className="inline-flex items-center justify-center px-8 py-4 bg-teal text-navy font-semibold rounded-xl text-lg hover:bg-teal-light transition-all shadow-lg shadow-teal/20 hover:shadow-teal/30">
               Explore Resources &amp; Tools
@@ -118,7 +119,7 @@ function FeaturesPreviewSection() {
     { title: "BDRS", description: "The Beyond Diagnosis Recovery System™: intake, the five-part BDRA pathway, separate Five Pillars and Caregiver tools, results and support connections.", link: "/bdrs", color: "teal" },
     { title: "STEPH / SARA", description: "Person-centred aging support through the STEPH™ framework and the Senior Aging Resource Assessment (SARA™).", link: "/steph-sara", color: "orange" },
     { title: "HBDI Resource Navigator", description: "Find practical supports and services based on your needs and location. Currently available for Ontario residents. More regions coming in the future.", link: "https://resources.healingbeyonddiagnosis.ca", color: "teal" },
-    { title: "Podcast", description: "Healing Beyond Diagnosis — real conversations about brain injury, invisible grief, identity, caregiving, and recovery.", link: "/podcast", color: "orange" },
+    { title: "Podcast", description: "The Recovery Paradox — real conversations about brain injury, invisible grief, identity, caregiving, and recovery.", link: "/podcast", color: "orange" },
   ];
   return (
     <section className="py-20 md:py-28 bg-gray-100"><div className="container mx-auto">
