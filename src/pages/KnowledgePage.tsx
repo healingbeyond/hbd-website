@@ -20,6 +20,22 @@ export function KnowledgePage() {
       <section className="container mx-auto max-w-4xl py-10 md:py-14">
         <article className="space-y-8">
           <p className="text-lg leading-relaxed text-navy/80">{item[3]}</p>
+          {theory && <section aria-labelledby="working-paper" className="space-y-4 rounded-xl border border-navy/15 bg-white p-6">
+            <h2 id="working-paper" className="text-2xl font-bold text-navy">Published working paper</h2>
+            <p className="font-semibold text-navy">Beyond Improvement: Rethinking Recovery, Identity, and Personal Autonomy Following Life-Changing Conditions</p>
+            <p className="text-sm text-navy/70">Corey Furnival · December 23, 2026 · Version 1.0 · Zenodo · Open access</p>
+            <p className="leading-relaxed text-navy/80">This conceptual working paper presents the expanded Beyond Diagnosis Theory™ for scholarly discussion and independent evaluation. It is not peer-reviewed or clinically validated. The theory, HBDI's practical reflection tools and any future research are distinct; publication does not establish the effectiveness of the framework or its tools.</p>
+            <div className="flex flex-wrap items-center gap-4">
+              <a href="https://doi.org/10.5281/zenodo.25586475" className="rounded-xl bg-teal px-5 py-3 font-semibold text-navy hover:bg-teal-light">Read or download the paper on Zenodo</a>
+              <a href="https://orcid.org/0009-0007-5415-3028" className="font-semibold text-teal-dark underline">Corey Furnival's ORCID profile</a>
+            </div>
+            <p className="break-words text-sm text-navy/80"><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.25586475" className="text-teal-dark underline">10.5281/zenodo.25586475</a></p>
+            <div className="border-t border-navy/10 pt-4 text-sm leading-relaxed text-navy/80">
+              <h3 className="mb-2 font-bold text-navy">Suggested citation (APA)</h3>
+              <p>Furnival, C. (2026). <cite>Beyond improvement: Rethinking recovery, identity, and personal autonomy following life-changing conditions</cite> (Version 1.0) [Working paper]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25586475" className="break-words text-teal-dark underline">https://doi.org/10.5281/zenodo.25586475</a></p>
+              <p className="mt-3">Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" className="text-teal-dark underline">CC BY-NC-ND 4.0</a>. The licence applies to the paper, not HBDI's assessment tools or branded assets.</p>
+            </div>
+          </section>}
           {item[4].map(([heading, body]) => <section key={heading} className="space-y-3"><h2 className="text-2xl font-bold text-navy">{heading}</h2><p className="leading-relaxed text-navy/80">{body}</p></section>)}
           {theory && <section className="space-y-3">
             <h2 className="text-2xl font-bold text-navy">Selected research and conceptual background</h2>

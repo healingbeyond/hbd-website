@@ -179,6 +179,8 @@ export function AboutPage() {
             <p className="text-sm font-semibold uppercase tracking-widest text-navy/70">6 · Founder and Lived Experience</p>
             <h2 className="mt-3 text-3xl font-bold text-navy">Corey Furnival, RSSW</h2>
             <p className="mt-2 font-semibold text-orange-dark">Founder, Healing Beyond Diagnosis Initiative</p>
+            <a href="https://orcid.org/0009-0007-5415-3028" className="mt-4 block text-sm font-semibold text-teal-dark underline">ORCID: 0009-0007-5415-3028</a>
+            <a href="https://doi.org/10.5281/zenodo.25586475" className="mt-3 block text-sm font-semibold text-teal-dark underline">Published working paper: Beyond Improvement (Version 1.0)</a>
           </div>
           <div className="space-y-5 text-lg leading-relaxed text-navy/70">
             <p>Corey’s experience of brain injury, invisible symptoms, identity change and gaps in emotional recovery support became the lived-experience foundation for HBDI.</p>
