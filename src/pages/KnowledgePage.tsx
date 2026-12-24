@@ -1,10 +1,11 @@
 import { Link, useLocation } from "react-router-dom";
-import { knowledge } from "@/seo/knowledge";
+import { knowledge, theoryReferences } from "@/seo/knowledge";
 
 export function KnowledgePage() {
   const path = useLocation().pathname.replace(/\/+$/, "");
   const item = knowledge.find(entry => "/" + entry[0] === path);
   if (!item) return null;
+  const theory = path === "/beyond-diagnosis-theory";
   const hub = path === "/knowledge-centre";
   return (
     <div className="bg-cream">
@@ -20,6 +21,11 @@ export function KnowledgePage() {
         <article className="space-y-8">
           <p className="text-lg leading-relaxed text-navy/80">{item[3]}</p>
           {item[4].map(([heading, body]) => <section key={heading} className="space-y-3"><h2 className="text-2xl font-bold text-navy">{heading}</h2><p className="leading-relaxed text-navy/80">{body}</p></section>)}
+          {theory && <section className="space-y-3">
+            <h2 className="text-2xl font-bold text-navy">Selected research and conceptual background</h2>
+            <p className="leading-relaxed text-navy/80">These readings explore related concepts across different populations and disciplines. They provide context for the developing framework, not independent evidence that Beyond Diagnosis Theory™ works.</p>
+            <ul className="list-disc space-y-3 pl-6">{theoryReferences.map(([label, href]) => <li key={href}><a href={href} className="font-semibold text-teal-dark underline hover:no-underline">{label}</a></li>)}</ul>
+          </section>}
           <section>
             <h2 className="text-2xl font-bold text-navy">{hub ? "Explore the frameworks and resources" : "Related information"}</h2>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">{item[5].map(([label, href]) => <Link key={href} to={href} className="rounded-xl border border-navy/10 bg-white p-5 font-semibold text-teal-dark hover:border-teal hover:underline focus-visible:ring-2 focus-visible:ring-teal">{label} →</Link>)}</div>
